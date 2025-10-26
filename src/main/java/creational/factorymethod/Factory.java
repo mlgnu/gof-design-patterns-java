@@ -1,4 +1,4 @@
-package factory;
+package creational.factorymethod;
 
 public class Factory {
     public static void main(String[] args) {

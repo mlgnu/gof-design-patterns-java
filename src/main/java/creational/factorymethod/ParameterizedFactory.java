@@ -1,4 +1,4 @@
-package factory;
+package creational.factorymethod;
 
 public class ParameterizedFactory {
         public static void main(String[] args) {
@@ -12,7 +12,7 @@ public class ParameterizedFactory {
         EASY, MEDIUM, HARD
     }
 
-     class ParameterizedEmulator extends Emulator{
+     class ParameterizedEmulator extends Emulator {
         private final GameDifficulty difficulty;
 
         public ParameterizedEmulator(GameDifficulty difficulty) {
